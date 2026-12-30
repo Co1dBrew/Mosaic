@@ -18,6 +18,7 @@ struct Checks {
         runPinningChecks(r)
         runMarkdownChecks(r)
         runExportChecks(r)
+        TelemetryChecks.run(r)
         await runClientChecks(r)
         await runTranscriptionChecks(r)
         await RetrievalFoundationChecks.run(r)
